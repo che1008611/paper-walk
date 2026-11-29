@@ -1,0 +1,9 @@
+*.blend
+*.blend1
+out/
+*.log
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
