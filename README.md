@@ -1,5 +1,7 @@
 # 纸片人走路循环实验
 
+<img src="examples/readme-preview.webp" alt="纸片人角色源图" width="100%">
+
 用 Blender + Python 生成纸片人走路循环的脚本实验。
 
 ## 文件
