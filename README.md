@@ -28,6 +28,9 @@
 
 只保留脚本和输入素材；`.blend`、输出图不随仓库分发。
 
+## 📥 成片下载
+
+成片已发布到 [Release v1.0.0](https://github.com/che1008611/paper-walk/releases/tag/v1.0.0)。
 ## 许可证
 
 脚本采用 MIT License，见 `LICENSE`。纸片人素材版权归原作者。
